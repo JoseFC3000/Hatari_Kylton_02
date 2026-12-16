@@ -197,7 +197,7 @@ static const ST_Vkey st_vkeys[VKBDX * VKBDY * 2] =
    { "Rght","Rght",SK_RIGHT  },
 
    /* Row 7: special */
-   { "Col", "Col", VKBD_COLOR},
+   { "",    "",    -1        },
    { "",    "",    -1        },
    { "",    "",    -1        },
    { "",    "",    -1        },
@@ -303,7 +303,7 @@ static const ST_Vkey st_vkeys[VKBDX * VKBDY * 2] =
    { "Bksp","Bksp",SK_BACKSP },
 
    /* Row 7 */
-   { "Col", "Col", VKBD_COLOR},
+   { "",    "",    -1        },
    { "",    "",    -1        },
    { "",    "",    -1        },
    { "",    "",    -1        },
