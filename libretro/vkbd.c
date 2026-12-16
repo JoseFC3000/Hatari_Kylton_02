@@ -184,7 +184,7 @@ void print_vkbd(void)
          /* Fill + border using libretro-graph */
          draw_fbox(kx + SPACING, ky + SPACING,
                    VK_XSIDE - SPACING*2, VK_YSIDE - SPACING*2,
-                   key_color, GRAPH_ALPHA_75);
+                   key_color, GRAPH_ALPHA_100);
          draw_box(kx + SPACING, ky + SPACING,
                   VK_XSIDE - SPACING*2, VK_YSIDE - SPACING*2,
                   retrow, retroh,
